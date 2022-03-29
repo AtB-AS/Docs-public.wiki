@@ -1,6 +1,6 @@
 ### App
-Language
-Environment
+- Language
+- Environment
 ### Webshop
-Language
-Environment
+- Language
+- Environment
