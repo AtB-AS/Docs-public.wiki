@@ -1,1 +1,0 @@
-Documentation of language and texts in the app, translated
